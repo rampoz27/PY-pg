@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python Playground — Belajar &amp; Coba Langsung</title>
+<meta name="description" content="Belajar dasar Python dan langsung menjalankan kodenya di browser. Tanpa install, tanpa cmd.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">🐍</span>
+    <div>
+      <h1>Python Playground</h1>
+      <p>Belajar dasar Python, langsung jalan di browser</p>
+    </div>
+  </div>
+  <div class="status">
+    <span id="status-badge" class="badge badge-load">Memuat runtime…</span>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <input id="search" type="search" placeholder="Cari materi…" autocomplete="off">
+    <nav id="lesson-list"></nav>
+    <p class="side-note">Semua kode berjalan di perangkatmu. Tidak ada yang dikirim ke server.</p>
+  </aside>
+
+  <main class="main">
+    <section id="lesson-panel" class="lesson-panel">
+      <p class="placeholder">Pilih materi di sebelah kiri untuk mulai.</p>
+    </section>
+
+    <section class="workbench">
+      <div class="toolbar">
+        <button id="run" class="btn btn-run" disabled>▶ Jalankan <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button>
+        <button id="stop" class="btn btn-stop" disabled>■ Stop</button>
+        <button id="clear" class="btn btn-ghost">Bersihkan output</button>
+        <label class="auto"><input type="checkbox" id="autorun"> jalankan otomatis</label>
+        <span id="cursor" class="cursor-info">baris 1, kolom 1</span>
+      </div>
+
+      <div class="editor-wrap">
+        <div id="gutter" class="gutter" aria-hidden="true"></div>
+        <textarea id="editor" spellcheck="false" autocomplete="off" autocapitalize="off"
+          aria-label="Editor kode Python">print("Halo, dunia!")</textarea>
+      </div>
+
+      <details class="stdin-box">
+        <summary>Input untuk <code>input()</code> — satu baris = satu input</summary>
+        <textarea id="stdin" spellcheck="false" placeholder="Baris pertama untuk input() pertama, dst."></textarea>
+      </details>
+
+      <div id="console" class="console" aria-live="polite">
+        <div class="console-hint">Output akan muncul di sini.</div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="js/lessons.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
