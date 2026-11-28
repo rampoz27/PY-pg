@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: python-playground
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /js/*
+        name: Cache-Control
+        value: public, max-age=3600
